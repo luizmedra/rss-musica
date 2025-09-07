@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Notícias da Música</title>
+    <link>https://kuzneza.github.io/rss-musica/rss-musica.xml</link>
+    <description>Atualizações sobre o mundo da música</description>
+
+    <item>
+      <title>🎸 Coldplay anuncia novo álbum para novembro</title>
+      <link>https://kuzneza.github.io/rss-musica/coldplay</link>
+      <description>O grupo britânico revelou detalhes do próximo disco, com influências eletrônicas.</description>
+      <pubDate>Sun, 07 Sep 2025 20:30:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>🎤 Festival Lollapalooza 2026 confirmado em SP</title>
+      <link>https://kuzneza.github.io/rss-musica/lollapalooza</link>
+      <description>Evento retorna com atrações internacionais e nacionais em São Paulo.</description>
+      <pubDate>Sun, 07 Sep 2025 19:00:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>🎧 Spotify revela as músicas mais tocadas do mês</title>
+      <link>https://kuzneza.github.io/rss-musica/spotify</link>
+      <description>Confira os hits que dominaram as playlists brasileiras em setembro.</description>
+      <pubDate>Sun, 07 Sep 2025 18:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
